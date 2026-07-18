@@ -2,12 +2,18 @@ import java.util.*;
 
 class MemberManagement {
     private List<Member> memberList = new ArrayList<>();
-
+    private int nextId = 1;
     public List<Member> getMemberList() {
         return memberList;
     }
 
-    public void addMember(Member m){
+    public void addMember(String name, String mobile){
+        Member member = getMemberByName(name);
+        if(member != null && member.getMobile().equalsIgnoreCase(mobile)){
+            System.out.println("Member already exists");
+            return;
+        }
+        Member m = new Member(nextId++, name, mobile);
         memberList.add(m);
     }
 
@@ -41,6 +47,15 @@ class MemberManagement {
         }else{
             System.out.println("Member not found");
         }
+    }
+
+    public Member getMemberByName(String name){
+        for(Member m : memberList){
+            if(m.getName().equalsIgnoreCase(name)){
+                return m;
+            }
+        }
+        return null;
     }
     public void displayIssuedBooks(Member m){
         for(Book b : m.getBooksIssued()){

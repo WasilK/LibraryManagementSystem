@@ -7,6 +7,17 @@ class Book {
     private Member issuedBy;
 
 
+    @Override
+    public String toString() {
+        return "Book{" +
+                "id=" + id +
+                ", title='" + title + '\'' +
+                ", issuedStatus=" + issuedStatus +
+                ", category='" + category + '\'' +
+                ", issuedBy=" + (issuedBy == null ? "None" : issuedBy.getName()) +
+                '}';
+    }
+
     public Book(int id, String title, String category) {
         this.id = id;
         this.title = title;
@@ -30,10 +41,6 @@ class Book {
 
     public int getId() {
         return id;
-    }
-
-    public void setId(int id) {
-        this.id = id;
     }
 
     public String getTitle() {

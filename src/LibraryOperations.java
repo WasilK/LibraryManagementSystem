@@ -2,25 +2,43 @@ import java.util.*;
 class LibraryOperations {
     BookManagement bm;
     MemberManagement mm;
-    public LibraryOperations(){
-
-    }
-
     public LibraryOperations(BookManagement bm, MemberManagement mm) {
         this.bm = bm;
         this.mm = mm;
     }
 
     public void issueBook(Book b, Member m){
-        if(b.isIssuedStatus()){
-            System.out.println("Book has already been issued");
-        }else{
-            b.setIssuedStatus(true);
-            b.setIssuedBy(m);
-            m.getBooksIssued().add(b);
+        if (b == null) {
+            System.out.println("Book not found.");
+            return;
         }
+
+        if (m == null) {
+            System.out.println("Member not found.");
+            return;
+        }
+
+        if (b.isIssuedStatus()) {
+            System.out.println("Book has already been issued.");
+            return;
+        }
+
+        b.setIssuedStatus(true);
+        b.setIssuedBy(m);
+        m.getBooksIssued().add(b);
+
+        System.out.println("Book issued successfully.");
     }
     public void returnBook(Book b, Member m){
+        if (b == null) {
+            System.out.println("Book not found.");
+            return;
+        }
+
+        if (m == null) {
+            System.out.println("Member not found.");
+            return;
+        }
         if(!b.isIssuedStatus()){
             System.out.println("Book has not been issued");
         }else{
@@ -32,8 +50,5 @@ class LibraryOperations {
                 System.out.println("This is not his book");
             }
         }
-    }
-    public List<Book> issuedBooks(){
-        return bm.getBookList().stream().filter(b -> b.isIssuedStatus() == true).toList();
     }
 }

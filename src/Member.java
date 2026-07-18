@@ -16,16 +16,26 @@ class Member {
         return id;
     }
 
-    public void setId(int id) {
-        this.id = id;
-    }
-
     public String getName() {
         return name;
     }
 
     public void setName(String name) {
         this.name = name;
+    }
+
+    @Override
+    public String toString() {
+        List<String> titles = new ArrayList<>();
+        for (Book book : booksIssued) {
+            titles.add(book.getTitle());
+        }
+        return "Member{" +
+                "id=" + id +
+                ", name='" + name + '\'' +
+                ", mobile='" + mobile + '\'' +
+                ", booksIssued=" + titles +
+                '}';
     }
 
     public String getMobile() {

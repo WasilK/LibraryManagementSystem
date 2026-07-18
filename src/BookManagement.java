@@ -1,17 +1,27 @@
  import java.util.*;
 class BookManagement {
+    private List<Book> bookList = new ArrayList<>();
+
+    private int nextId = 1;
     public List<Book> getBookList() {
         return bookList;
     }
 
-    private List<Book> bookList = new ArrayList<>();
-     public void addBook(Book b){
-         bookList.add(b);
-     }
+    public void addBook(String title, String category) {
+        Book existingBook = getBookByTitle(title);
+
+        if (existingBook != null &&
+                existingBook.getCategory().equalsIgnoreCase(category)) {
+            System.out.println("Book already exists");
+            return;
+        }
+        Book b = new Book(nextId++, title, category);
+        bookList.add(b);
+    }
 
     public void displayBookList() {
         for(Book b : bookList){
-            System.out.println(b.getId() + " " + b.getTitle() + " " + b.isIssuedStatus() + " "+ b.getCategory());
+            System.out.println(b.getId() + " " + b.getTitle() + " " + b.isIssuedStatus() + " "+ b.getCategory() + " " + b.getIssuedBy());
         }
     }
 
@@ -20,6 +30,15 @@ class BookManagement {
              if(b.getId() == id) return b;
          }
          return null;
+    }
+
+    public Book getBookByTitle(String title){
+        for(Book b : bookList){
+            if(b.getTitle().equalsIgnoreCase(title)){
+                return b;
+            }
+        }
+        return null;
     }
 
     public void updateBook(int id, String title, String category){
@@ -39,5 +58,12 @@ class BookManagement {
         }else{
             System.out.println("Book not found");
         }
+    }
+    public List<Book> issuedBooks(){
+        return bookList.stream().filter(b -> b.isIssuedStatus()).toList();
+    }
+
+    public List<Book> availableBooks(){
+        return bookList.stream().filter(b -> !b.isIssuedStatus()).toList();
     }
  }
