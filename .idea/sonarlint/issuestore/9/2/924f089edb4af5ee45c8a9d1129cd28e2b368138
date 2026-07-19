@@ -1,5 +1,50 @@
 
+r
+java:S11926"PDefine a constant instead of duplicating this literal "Enter Book ID: " 5 times.(´›ù„şÿÿÿÿ8“İôÍ÷3
+o
+java:S11929"RDefine a constant instead of duplicating this literal "Enter Member ID: " 5 times.(³˜í¬8”İôÍ÷3
 7
-java:S1220""Move this file to a named package.8ã¢²„÷3
-C
-java:S1128"&Remove this unused import 'java.util'.(Î€ŒÙ8ÕÁ´„÷3
+java:S1220""Move this file to a named package.8•İôÍ÷3
+F	java:S106	"+Replace this use of System.out by a logger.(¸Í¦J8ŒßôÍ÷3
+L	java:S106
+"+Replace this use of System.out by a logger.(åÎ› şÿÿÿÿ8ŒßôÍ÷3
+F	java:S106"+Replace this use of System.out by a logger.(¥V8ŒßôÍ÷3
+G	java:S106"+Replace this use of System.out by a logger.(ÒüÖ8ßôÍ÷3
+L	java:S106"+Replace this use of System.out by a logger.(Ğ±ˆüÿÿÿÿ8ßôÍ÷3
+F	java:S106"+Replace this use of System.out by a logger.(ÜÄ¡]8ßôÍ÷3
+G	java:S106"+Replace this use of System.out by a logger.(â×ûä8ßôÍ÷3
+L	java:S106"+Replace this use of System.out by a logger.(óÈş‰ùÿÿÿÿ8ßôÍ÷3
+L	java:S106"+Replace this use of System.out by a logger.(º´ƒçÿÿÿÿÿ8ßôÍ÷3
+E	java:S106"+Replace this use of System.out by a logger.(€Œ8ßôÍ÷3
+G	java:S106"+Replace this use of System.out by a logger.(†¶ÿ£8ßôÍ÷3
+G	java:S106"+Replace this use of System.out by a logger.(üáø€8ßôÍ÷3
+G	java:S106"+Replace this use of System.out by a logger.(ö²Èé8ßôÍ÷3
+G	java:S106"+Replace this use of System.out by a logger.(îà8ßôÍ÷3
+G	java:S106"+Replace this use of System.out by a logger.(ÀåØ‘8ßôÍ÷3
+L	java:S106"+Replace this use of System.out by a logger.(ßÖøÇÿÿÿÿÿ8ßôÍ÷3
+L	java:S106"+Replace this use of System.out by a logger.(ïÚâÀşÿÿÿÿ8‘ßôÍ÷3
+L	java:S106"+Replace this use of System.out by a logger.(ïÊĞ ıÿÿÿÿ8‘ßôÍ÷3
+G	java:S106""+Replace this use of System.out by a logger.(•«éÈ8“ßôÍ÷3
+L	java:S106%"+Replace this use of System.out by a logger.(æ¼É×øÿÿÿÿ8“ßôÍ÷3
+F	java:S106,"+Replace this use of System.out by a logger.(§ÕŒE8”ßôÍ÷3
+G	java:S106/"+Replace this use of System.out by a logger.(ñş‚É8”ßôÍ÷3
+L	java:S1066"+Replace this use of System.out by a logger.(´›ù„şÿÿÿÿ8•ßôÍ÷3
+G	java:S1069"+Replace this use of System.out by a logger.(³˜í¬8–ßôÍ÷3
+L	java:S106D"+Replace this use of System.out by a logger.(´›ù„şÿÿÿÿ8—ßôÍ÷3
+G	java:S106G"+Replace this use of System.out by a logger.(³˜í¬8—ßôÍ÷3
+L	java:S106b"+Replace this use of System.out by a logger.(´›ù„şÿÿÿÿ8™ßôÍ÷3
+L	java:S106f"+Replace this use of System.out by a logger.(Ãñ’²øÿÿÿÿ8™ßôÍ÷3
+G	java:S106j"+Replace this use of System.out by a logger.(•«éÈ8šßôÍ÷3
+L	java:S106m"+Replace this use of System.out by a logger.(ÙŒ¿’ûÿÿÿÿ8šßôÍ÷3
+G	java:S106q"+Replace this use of System.out by a logger.(³˜í¬8šßôÍ÷3
+G	java:S106u"+Replace this use of System.out by a logger.(×¥ñİ8›ßôÍ÷3
+L	java:S106y"+Replace this use of System.out by a logger.(´›ù„şÿÿÿÿ8›ßôÍ÷3
+G	java:S106}"+Replace this use of System.out by a logger.(—ÌØ¯8œßôÍ÷3
+H	java:S106€"+Replace this use of System.out by a logger.(ÀÒ°…8œßôÍ÷3
+H	java:S106‡"+Replace this use of System.out by a logger.(³˜í¬8ßôÍ÷3
+M	java:S106‹"+Replace this use of System.out by a logger.(Å·»…ıÿÿÿÿ8ßôÍ÷3
+H	java:S106"+Replace this use of System.out by a logger.(ºë´Æ8ßôÍ÷3
+M	java:S106•"+Replace this use of System.out by a logger.(´›ù„şÿÿÿÿ8ßôÍ÷3
+H	java:S106"+Replace this use of System.out by a logger.(³˜í¬8ŸßôÍ÷3
+M	java:S106¥"+Replace this use of System.out by a logger.(€ø†§ıÿÿÿÿ8 ßôÍ÷3
+H	java:S106©"+Replace this use of System.out by a logger.(Û²ÂÆ8 ßôÍ÷3

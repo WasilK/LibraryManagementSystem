@@ -19,7 +19,7 @@ class MemberManagement {
 
     public void displayMemberList() {
         for(Member m : memberList){
-            System.out.println(m.getId() + " " + m.getName() + " " + m.getMobile());
+            System.out.println(m.getId() + " " + m.getName() + " " + m.getMobile() + " " + m.getBooksIssued());
         }
     }
 
@@ -43,6 +43,11 @@ class MemberManagement {
     public void deleteMember(int id){
         Member m = getMemberById(id);
         if(m != null){
+            List<Book> books = m.getBooksIssued();
+            for(Book b : books){
+                b.setIssuedStatus(false);
+                b.setIssuedBy(null);
+            }
             memberList.remove(m);
         }else{
             System.out.println("Member not found");

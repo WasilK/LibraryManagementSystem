@@ -1,8 +1,13 @@
 
 7
-java:S1220""Move this file to a named package.8‹¡«„÷3
-L	java:S106"+Replace this use of System.out by a logger.(‘­«„ûÿÿÿÿ8–¡«„÷3
-G	java:S106"+Replace this use of System.out by a logger.(«”üü8—¡«„÷3
-G	java:S106 "+Replace this use of System.out by a logger.(¹¢Ô 8˜¡«„÷3
-D
-java:S1125%"'Remove the unnecessary boolean literal.(°¬‘É8š¡«„÷3
+java:S1220""Move this file to a named package.8«¿è¤÷3
+L	java:S106"+Replace this use of System.out by a logger.(Ý×Ó–ùÿÿÿÿ8ü¨ë¤÷3
+L	java:S106"+Replace this use of System.out by a logger.(‘•ÛØøÿÿÿÿ8þ¨ë¤÷3
+F	java:S106"+Replace this use of System.out by a logger.(ïáˆb8šÍñ¤÷3
+L	java:S106"+Replace this use of System.out by a logger.(»Ë˜ÿýÿÿÿÿ8›Íñ¤÷3
+L	java:S106""+Replace this use of System.out by a logger.(Ý×Ó–ùÿÿÿÿ8œÍñ¤÷3
+L	java:S106'"+Replace this use of System.out by a logger.(‘•ÛØøÿÿÿÿ8žÍñ¤÷3
+G	java:S106+"+Replace this use of System.out by a logger.(«”üü8³£ô¤÷3
+G	java:S1062"+Replace this use of System.out by a logger.(¹¢Ô 8´£ô¤÷3
+C
+java:S1128"&Remove this unused import 'java.util'.(Î€ŒÙ8»Ù³¦÷3

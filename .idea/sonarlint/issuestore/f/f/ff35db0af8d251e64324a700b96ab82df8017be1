@@ -1,6 +1,9 @@
 
 7
-java:S1220""Move this file to a named package.8ãÅµ€÷3
-F	java:S106"+Replace this use of System.out by a logger.(¤İÿ8òÅµ€÷3
-G	java:S106"+Replace this use of System.out by a logger.(‰âŸû8óÅµ€÷3
-G	java:S106("+Replace this use of System.out by a logger.(‰âŸû8–Üµ€÷3
+java:S1220""Move this file to a named package.8† £Î÷3
+L	java:S106"+Replace this use of System.out by a logger.(ØÅÍ™ûÿÿÿÿ8™ £Î÷3
+L	java:S106 "+Replace this use of System.out by a logger.(ë«Üúúÿÿÿÿ8š £Î÷3
+G	java:S106:"+Replace this use of System.out by a logger.(‰âŸû8 £Î÷3
+G	java:S106G"+Replace this use of System.out by a logger.(‰âŸû8 £Î÷3
+G	java:S106L"+Replace this use of System.out by a logger.(µš¦¸8Ÿ £Î÷3
+L	java:S106R"+Replace this use of System.out by a logger.(ÿ¿±ÿÿÿÿÿ8  £Î÷3

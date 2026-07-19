@@ -2,6 +2,14 @@
 class BookManagement {
     private List<Book> bookList = new ArrayList<>();
 
+    @Override
+    public String toString() {
+        return "BookManagement{" +
+                "bookList=" + bookList +
+                ", nextId=" + nextId +
+                '}';
+    }
+
     private int nextId = 1;
     public List<Book> getBookList() {
         return bookList;
@@ -54,16 +62,24 @@ class BookManagement {
     public void deleteBook(int id){
         Book b = getBookById(id);
         if(b != null){
+            if(b.isIssuedStatus()){
+                Member m = b.getIssuedBy();
+                m.getBooksIssued().remove(b);
+            }
             bookList.remove(b);
         }else{
             System.out.println("Book not found");
         }
     }
-    public List<Book> issuedBooks(){
-        return bookList.stream().filter(b -> b.isIssuedStatus()).toList();
+    public void displayIssuedBooks(){
+        for(Book b : bookList){
+            if(b.isIssuedStatus()) System.out.println(b.getId() + " " + b.getTitle());
+        }
     }
 
-    public List<Book> availableBooks(){
-        return bookList.stream().filter(b -> !b.isIssuedStatus()).toList();
+    public void displayAvailableBooks(){
+        for(Book b : bookList){
+            if(!b.isIssuedStatus()) System.out.println(b.getId() + " " + b.getTitle());
+        }
     }
  }
